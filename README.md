@@ -1,182 +1,158 @@
-<!-- README de perfil de GitHub -->
+<!-- README de perfil de GitHub · Yeison Cano -->
 
-<h1 align="center">Hola, soy Yeison Cano 👋</h1>
-<h3 align="center">Backend Engineer · Python · Node.js · Java (Spring Boot) · AWS</h3>
+<h1 align="center">Yeison Cano</h1>
+<h3 align="center">Backend Engineer · AI Engineer · AWS Certified Solutions Architect – Associate</h3>
 
 <p align="center">
-  Diseño y construyo <strong>APIs REST y servicios backend sobre arquitecturas distribuidas</strong>,
-  con foco en <strong>rendimiento, observabilidad y escalabilidad</strong> — e <strong>IA aplicada</strong> como diferenciador.
+  Construyo <strong>microservicios y APIs REST en producción</strong> con Python, Java y Node.js,
+  sobre <strong>arquitecturas cloud seguras y escalables en AWS y Azure</strong>,
+  y llevo <strong>IA generativa (LLMs, RAG, agentes, Text-to-SQL)</strong> a sistemas reales.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Medellín-Colombia-0A66C2?style=for-the-badge" alt="Ubicación" />
-  <a href="mailto:yeisonc2002@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contáctame-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
   <a href="https://www.linkedin.com/in/yeison-cano-3a35a9362">
-    <img src="https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Yeison_Cano-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/YeisonCanoP">
-    <img src="https://img.shields.io/badge/GitHub-YeisonCanoP-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="mailto:yeisonc2002@gmail.com">
+    <img src="https://img.shields.io/badge/Email-yeisonc2002%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
+  <img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS Certified Solutions Architect – Associate" />
+  <img src="https://img.shields.io/badge/Medellín,_Colombia-UTC--5-555555?style=flat-square" alt="Ubicación" />
 </p>
 
 ---
 
-## 🚀 Sobre mí
+## Sobre mí
 
-Ingeniero backend con ~3 años construyendo **APIs REST y microservicios** sobre **arquitecturas distribuidas**, con foco en rendimiento, trazabilidad y escalabilidad. Actualmente en **Innovati Software**, trabajando en arquitectura backend y decisiones técnicas de plataforma.
+Ingeniero Backend y AI Engineer con **más de 3 años de experiencia** construyendo servicios backend en producción.
+Diseño soluciones de extremo a extremo: APIs, modelado de datos, contenedores, CI/CD y observabilidad,
+desplegadas en **AWS y Azure**.
 
-### Lo que hago
-- Backend en **Python (FastAPI)**, **Node.js** y **Java (Spring Boot)**
-- Diseño de **APIs REST**, integraciones y arquitecturas de servicios
-- **Logging estructurado, métricas y trazabilidad** (observabilidad de extremo a extremo)
-- **Caching con Redis**: estrategias de TTL e invalidación
-- Despliegues en **AWS** con **Docker**
-- **IA aplicada**: LLMs, embeddings, RAG y consultas en lenguaje natural (SQL + LLM)
+Me especializo en **IA generativa aplicada**: pipelines RAG, agentes con *function calling*, sistemas multimodales
+y **Text-to-SQL con guardrails**, usando Amazon Bedrock, OpenAI y Azure AI Foundry.
 
-Me gusta construir tecnología útil, bien pensada y lista para producción.
+Actualmente trabajo como **Ingeniero Backend en la plataforma de IA / LLM de Innovati Software**
+y estudio **Ingeniería de Software en la Universidad Nacional de Colombia**.
 
 ---
 
-## 🎯 Especialidades
+## Áreas de trabajo
 
-- **Backend & Sistemas Distribuidos:** APIs REST, microservicios, autenticación e integraciones
-- **Rendimiento & Caching:** Redis, estrategias de TTL e invalidación, optimización de consultas
-- **Observabilidad:** logging estructurado, métricas, trazabilidad y monitoreo
-- **Cloud & DevOps:** AWS (EC2, S3, Lambda, CloudWatch), Docker
-- **IA aplicada:** OpenAI, AWS Bedrock, embeddings, búsqueda semántica, RAG, NLP y SQL + LLM
+| Área | Qué hago |
+|---|---|
+| **Backend y APIs** | Microservicios y APIs REST con FastAPI, Spring Boot y Node.js · OpenAPI, Pydantic, asyncio · JWT / OAuth2 |
+| **Cloud** | Arquitecturas en AWS (Bedrock, Lambda, EC2, S3, Cognito, VPC, IAM) y Azure (AI Foundry, Container Apps, APIM, Key Vault) |
+| **IA generativa** | RAG, embeddings, bases vectoriales, agentes, *function calling*, Text-to-SQL, guardrails y prompt engineering |
+| **Datos** | PostgreSQL, MongoDB, Azure Cosmos DB y Redis · modelado de datos y optimización de consultas |
+| **DevOps y observabilidad** | Docker, CI/CD con GitHub Actions, CloudWatch y Application Insights |
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## Tecnologías
 
-<div align="center">
-
-### 💻 Lenguajes
+**Lenguajes**
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
 </p>
 
-### ⚙️ Backend
+**Backend**
 <p>
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_API-0F172A?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/OpenAPI-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white" alt="OpenAPI" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
 </p>
 
-### 🎨 Frontend
+**IA generativa**
 <p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" />
+  <img src="https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="Amazon Bedrock" />
+  <img src="https://img.shields.io/badge/Azure_AI_Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure AI Foundry" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white" alt="Anthropic" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LlamaIndex-6E56CF?style=flat-square" alt="LlamaIndex" />
+  <img src="https://img.shields.io/badge/FAISS-4B5563?style=flat-square" alt="FAISS" />
 </p>
 
-### 🤖 AI / Data
+**Cloud y DevOps**
 <p>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Bedrock-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/LlamaIndex-6E56CF?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/FAISS-4B5563?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Embeddings-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/NLP-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
 </p>
 
-### ☁️ Cloud / DevOps
+**Bases de datos**
 <p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white" />
-  <img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge&logo=amazoncloudwatch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Cosmos_DB-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure Cosmos DB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
 </p>
-
-### 🗄️ Bases de datos
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
-
-</div>
 
 ---
 
-## 📌 Proyectos destacados
+## Proyectos destacados
 
-### 📊 API de Métricas de Negocio (Analytics Backend)
-Servicio backend para **métricas, eventos y observabilidad** de asistentes conversacionales y servicios backend.
+### Motor Text-to-SQL con LLMs
+Servicio que convierte preguntas de negocio en lenguaje natural en **consultas SQL validadas y auditables**.
 
-**Qué incluye**
-- Agregaciones en **PostgreSQL** para métricas de negocio
-- **Caching con Redis** (estrategias de TTL e invalidación) para respuestas de baja latencia
-- **Logging estructurado**, monitoreo y seguimiento de eventos críticos
-- Métricas operativas para mejora continua
+- Pipeline con Amazon Bedrock, Azure AI Foundry y LangChain
+- Guardrails de seguridad y validación de consultas antes de ejecutarlas
+- Trazabilidad completa para auditoría
+- **Reducción de ~70% en el tiempo de generación de reportes**
 
-**Stack:** `Python` `FastAPI` `PostgreSQL` `Redis` `CloudWatch` `Grafana` `Docker`
+`Python` `FastAPI` `Amazon Bedrock` `Azure AI Foundry` `LangChain` `SQL` `Docker`
 
----
+### Sistema multimodal para diagramas eléctricos unifilares
+Sistema de **visión + LLM** que interpreta imágenes de diagramas eléctricos unifilares y las convierte en datos estructurados.
 
-### 🏗️ Plataforma backend de atención, cotización y facturación (sector construcción)
-Servicios backend que integran **CRM, cotizaciones y facturación automatizada**, con una capa conversacional asistida por IA para atención al cliente.
+- Validación de imágenes de entrada
+- Extracción estructurada a JSON
+- Persistencia en Azure Cosmos DB (API de MongoDB)
+- Pruebas de integración
 
-**Qué incluye**
-- **APIs REST** e integración con CRM
-- Generación automatizada de cotizaciones y facturas
-- Contexto conversacional y trazabilidad operativa
-- Capa de IA aplicada para atención al cliente
+`Python` `LLM multimodal` `Azure Cosmos DB` `Docker`
 
-**Stack:** `Python` `FastAPI` `OpenAI API` `AWS` `MongoDB` `Docker`
+### Plataforma de IA conversacional para atención, cotización y facturación
+Backend de extremo a extremo de un chatbot para atención al cliente, cotizaciones y facturación, integrado con el CRM corporativo.
 
----
+- Pipeline RAG con LlamaIndex, embeddings e índices de dominio
+- Políticas de contexto y guardrails para reducir escalamientos
+- Despliegue en AWS con Docker
+- **Aumento de 60% en la eficiencia operativa**
 
-### 🧠 Motor SQL + LLM para consultas en lenguaje natural
-Servicio backend que convierte preguntas de negocio en **consultas SQL confiables**, con validaciones, control de calidad y trazabilidad.
-
-**Qué incluye**
-- Traducción de lenguaje natural a SQL
-- Capa de validación y seguridad de consultas
-- Trazas para auditoría
-- Mejor acceso a datos para equipos no técnicos
-
-**Stack:** `Python` `SQL` `AWS Bedrock` `LLM` `Docker`
+`Python` `FastAPI` `OpenAI GPT-4` `LlamaIndex` `MongoDB` `AWS` `Docker`
 
 ---
 
-## 📜 Formación y certificaciones
+## Certificaciones y formación
 
-- **Ingeniería de Software** — Universidad Nacional de Colombia (UNAL), Medellín · *en curso, grado esperado dic. 2026*
-- **Java y Spring Boot**
-- **Java Orientado a Objetos** — Oracle Next Education (G5)
-- **Docker: Fundamentos**
+- **AWS Certified Solutions Architect – Associate (SAA-C03)** — Amazon Web Services, 2026
+- **Java con Spring Boot** y **Java Orientado a Objetos** — Oracle Next Education (ONE), G5
+- **Ingeniería de Software** — Universidad Nacional de Colombia (UNAL), Medellín · en curso, grado esperado dic. 2027
+
+**Idiomas:** Español (nativo) · Inglés (B1)
 
 ---
 
-## 📈 Actividad en GitHub
+## Actividad en GitHub
 
 <p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeisonCanoP&layout=compact&theme=tokyonight&hide_border=true" />
-  <img height="160em" src="https://streak-stats.demolab.com?user=YeisonCanoP&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 🤝 Contacto
-
-<p>
-  📧 <strong>Email:</strong> <a href="mailto:yeisonc2002@gmail.com">yeisonc2002@gmail.com</a><br/>
-  💼 <strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/yeison-cano-3a35a9362">yeison-cano</a><br/>
-  📍 <strong>Ubicación:</strong> Medellín, Colombia
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeisonCanoP&layout=compact&hide_border=true&theme=default" alt="Lenguajes más usados" />
+  <img height="150" src="https://streak-stats.demolab.com?user=YeisonCanoP&hide_border=true&theme=default" alt="Racha de contribuciones" />
 </p>
 
 ---
 
 <p align="center">
-  <i>Hecho con café, backend y obsesión por construir cosas bien hechas ☕</i>
+  ¿Hablamos de backend, arquitectura cloud o IA aplicada?
+  <a href="https://www.linkedin.com/in/yeison-cano-3a35a9362">LinkedIn</a> ·
+  <a href="mailto:yeisonc2002@gmail.com">yeisonc2002@gmail.com</a>
 </p>
