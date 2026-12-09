@@ -36,7 +36,7 @@ Trabajo el ciclo completo: diseño de la API, modelo de datos, contenedores, des
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **Consultas SQL en lenguaje natural**
 
@@ -47,18 +47,7 @@ Redujo **cerca de 70%** el tiempo que toma generar un reporte.
 <sub>Bedrock · AI Foundry · LangChain · FastAPI</sub>
 
 </td>
-<td width="33%" valign="top">
-
-**Lectura de diagramas eléctricos**
-
-Recibe la imagen de un diagrama unifilar, extrae los equipos y conexiones con un modelo de visión y guarda el resultado como JSON en Cosmos DB.
-
-Incluye validación de imágenes y pruebas de integración.
-
-<sub>Python · Visión + LLM · Cosmos DB · Docker</sub>
-
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **Asistente de atención y cotización**
 
